@@ -1,3 +1,8 @@
-8 passed, coverage 86%
-No key -> 401
-Wrong key -> 403
+Test run: 8 passed, coverage 86%
+
+Live API responses:
+GET /health -> HTTP 200 {"status":"ok"}
+POST /sessions (no key) -> HTTP 401 {"error":"API key required"}
+POST /sessions (wrong key) -> HTTP 403 {"error":"Invalid API key"}
+POST /sessions (valid test key) -> HTTP 201 {"id":"d5f6ed5f-72bb-4fa5-a68c-de7ebff147ff"}
+GET /sessions/{id}/messages -> HTTP 200 {"messages":[]}
