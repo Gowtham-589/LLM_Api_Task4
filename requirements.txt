@@ -1,0 +1,7 @@
+fastapi
+httpx
+pydantic
+pydantic-settings
+pytest
+pytest-cov
+uvicorn
