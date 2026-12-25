@@ -5,3 +5,4 @@ pydantic-settings
 pytest
 pytest-cov
 uvicorn
+
