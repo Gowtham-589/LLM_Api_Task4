@@ -15,3 +15,4 @@ No key -> 401 | Wrong key -> 403 | Valid key -> 201
 RESULT=8 passed, coverage 85% | No key -> 401 | Wrong key -> 403 | Valid key -> 201
 TEST_EXIT_CODE=0
 API_CHECK_EXIT_CODE=0
+
