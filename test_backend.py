@@ -8,7 +8,6 @@ from backend.models import MAX_MESSAGE_LENGTH
 
 API_KEY = "test-api-key"
 
-
 class DummyLLM:
     async def reply(self, messages):
         return f"Echo: {messages[-1].content}"
