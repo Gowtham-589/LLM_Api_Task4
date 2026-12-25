@@ -1,6 +1,11 @@
+import sys
+from pathlib import Path
 from typing import Protocol
 
 import httpx
+
+if __package__ in {None, ""}:
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from backend.models import Message
 

@@ -1,8 +1,17 @@
-Test run: 8 passed, coverage 86%
+........                                                                 [100%]
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
 
-Live API responses:
-GET /health -> HTTP 200 {"status":"ok"}
-POST /sessions (no key) -> HTTP 401 {"error":"API key required"}
-POST /sessions (wrong key) -> HTTP 403 {"error":"Invalid API key"}
-POST /sessions (valid test key) -> HTTP 201 {"id":"d5f6ed5f-72bb-4fa5-a68c-de7ebff147ff"}
-GET /sessions/{id}/messages -> HTTP 200 {"messages":[]}
+Name                Stmts   Miss  Cover
+---------------------------------------
+backend\llm.py         26     11    58%
+backend\main.py       109     12    89%
+backend\models.py      22      0   100%
+---------------------------------------
+TOTAL                 157     23    85%
+8 passed, 1 warning in 2.14s
+
+No key -> 401 | Wrong key -> 403 | Valid key -> 201
+RESULT=8 passed, coverage 85% | No key -> 401 | Wrong key -> 403 | Valid key -> 201
+TEST_EXIT_CODE=0
+API_CHECK_EXIT_CODE=0
